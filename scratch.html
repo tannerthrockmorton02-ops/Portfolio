@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exploring Space | Tanner Throckmorton</title>
+
+    <!-- Custom Stylesheet - NO Bootstrap -->
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <!-- ========== TOP NAVIGATION ========== -->
+    <div id="topnav">
+        <a href="index.html">&#8592; Portfolio</a>
+        <a href="#explore">Explore</a>
+        <a href="#missions">Missions</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#video">Video</a>
+        <a href="#data">Data</a>
+        <a href="app.html" id="game-link">&#128640; Play the Game</a>
+    </div>
+
+    <!-- ========== HERO SECTION ========== -->
+    <div id="hero">
+        <div id="hero-content">
+            <h1>Exploring the Universe</h1>
+            <p>A passion for the cosmos, from distant galaxies to our own solar system</p>
+            <a href="#explore" class="scroll-btn">Begin the Journey &#8595;</a>
+        </div>
+    </div>
+
+    <!-- ========== SECTION 1: ABOUT SPACE ========== -->
+    <div id="explore" class="section-wrapper">
+        <div class="section-inner">
+            <h2>Why Space Fascinates Me</h2>
+            <p>
+                Space has always been the ultimate frontier. It is vast, mysterious, and it pushes humanity
+                to reach further than we ever thought possible. From the first Moon landing to the James Webb Space
+                Telescope capturing galaxies billions of light-years away, our exploration of the cosmos stands as
+                one of the greatest things we have ever done.
+            </p>
+            <p>
+                What draws me in is the sheer scale of it all. The universe contains over two trillion galaxies and
+                we have barely begun to explore our own corner of it. Every new discovery opens ten more questions,
+                and I find that sense of endless curiosity exciting.
+            </p>
+        </div>
+    </div>
+
+    <!-- ========== SECTION 2: MISSIONS (NESTED LIST) ========== -->
+    <div id="missions" class="section-wrapper dark-bg">
+        <div class="section-inner">
+            <h2>Top Space Missions of All Time</h2>
+            <p>These historic missions have forever changed our understanding of the universe:</p>
+
+            <!-- Ordered list with embedded unordered lists -->
+            <ol class="missions-list">
+                <li>
+                    <strong>Apollo 11 (1969)</strong>
+                    <ul>
+                        <li>First crewed Moon landing in human history</li>
+                        <li>Neil Armstrong and Buzz Aldrin walked on the lunar surface</li>
+                        <li>Collected 47.5 lbs of Moon rock and soil samples</li>
+                        <li>Michael Collins piloted the Command Module in lunar orbit</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Voyager 1 &amp; 2 (1977)</strong>
+                    <ul>
+                        <li>First spacecraft to travel into interstellar space</li>
+                        <li>Sent back the iconic &ldquo;Pale Blue Dot&rdquo; image of Earth</li>
+                        <li>Flew past Jupiter, Saturn, Uranus, and Neptune</li>
+                        <li>Still transmitting data from over 14 billion miles away</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Hubble Space Telescope (1990)</strong>
+                    <ul>
+                        <li>Revealed galaxies over 13 billion light-years away</li>
+                        <li>Helped determine the age of the universe (~13.8 billion years)</li>
+                        <li>Captured over 1.5 million scientific observations</li>
+                        <li>Revolutionized nearly every field of astronomy</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Mars Curiosity Rover (2012)</strong>
+                    <ul>
+                        <li>Landed in Gale Crater on the surface of Mars</li>
+                        <li>Confirmed ancient Mars once had water and habitable conditions</li>
+                        <li>Detected organic molecules, the building blocks of life</li>
+                        <li>Still operational after more than a decade on Mars</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>James Webb Space Telescope (2021)</strong>
+                    <ul>
+                        <li>Most powerful and complex space telescope ever built</li>
+                        <li>Capable of seeing light from the first galaxies after the Big Bang</li>
+                        <li>Revealed stunning detail in nebulae, exoplanets, and deep space</li>
+                        <li>Fundamentally transformed our understanding of the early universe</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- ========== SECTION 3: GALLERY ========== -->
+    <div id="gallery" class="section-wrapper">
+        <div class="section-inner">
+            <h2>Space Gallery</h2>
+            <p>Some of the most breathtaking images ever captured of our universe:</p>
+
+            <div id="image-grid">
+
+                <figure>
+                    <img
+                        src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1280&q=80"
+                        alt="Hubble Ultra Deep Field showing thousands of galaxies" />
+                    <figcaption>Hubble Ultra Deep Field: Over 10,000 galaxies in one image</figcaption>
+                </figure>
+
+                <figure>
+                    <img
+                        src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/International_Space_Station_after_undocking_of_STS-132.jpg/1280px-International_Space_Station_after_undocking_of_STS-132.jpg"
+                        alt="International Space Station in orbit" />
+                    <figcaption>International Space Station: A marvel of human collaboration</figcaption>
+                </figure>
+
+                <figure>
+                    <img
+                        src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?w=1280&q=80"
+                        alt="Milky Way arching across the night sky" />
+                    <figcaption>The Milky Way: Our home galaxy with over 200 billion stars</figcaption>
+                </figure>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== SECTION 4: YOUTUBE VIDEO ========== -->
+    <div id="video" class="section-wrapper dark-bg">
+        <div class="section-inner">
+            <h2>Watch &amp; Learn</h2>
+            <p>Take a stunning 4K virtual tour of the Moon, brought to you by NASA's Goddard Space Flight Center:</p>
+
+            <div id="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/04YHphfmBEg"
+                    title="NASA Tour of the Moon in 4K - SVS"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== SECTION 5: TABLEAU DATA ========== -->
+    <div id="data" class="section-wrapper">
+        <div class="section-inner">
+            <h2>SpaceX Mission Data</h2>
+            <p>
+                Explore this live, interactive Tableau visualization tracking SpaceX launches over time.
+                Click, filter, and interact with the data below:
+            </p>
+
+            <div id="tableau-container">
+                <div class="tableauPlaceholder" id="viz1" style="position: relative;">
+                    <noscript>
+                        <a href="#">
+                            <img alt="SpaceX Missions Timeline"
+                                src="https://public.tableau.com/static/images/In/InteractiveTimelineofSpaceXMissions/SpaceXMissions/1_rss.png"
+                                style="border: none" />
+                        </a>
+                    </noscript>
+                    <object class="tableauViz" style="display:none;">
+                        <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F" />
+                        <param name="embed_code_version" value="3" />
+                        <param name="site_root" value="" />
+                        <param name="name" value="InteractiveTimelineofSpaceXMissions/SpaceXMissions" />
+                        <param name="tabs" value="no" />
+                        <param name="toolbar" value="yes" />
+                        <param name="animate_transition" value="yes" />
+                        <param name="display_static_image" value="yes" />
+                        <param name="display_spinner" value="yes" />
+                        <param name="display_overlay" value="yes" />
+                        <param name="display_count" value="yes" />
+                        <param name="language" value="en-US" />
+                    </object>
+                </div>
+                <script type="text/javascript">
+                    var divElement = document.getElementById('viz1');
+                    var vizElement = divElement.getElementsByTagName('object')[0];
+                    vizElement.style.width = '100%';
+                    vizElement.style.height = (divElement.offsetWidth * 0.75) + 'px';
+                    var scriptElement = document.createElement('script');
+                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+                    vizElement.parentNode.insertBefore(scriptElement, vizElement);
+                </script>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== FOOTER ========== -->
+    <div id="footer">
+        <p>Created by Tanner Throckmorton &bull; BYU Provo</p>
+        <p>
+            <a href="index.html">&#8592; Back to Portfolio</a>
+            &nbsp;&nbsp;|&nbsp;&nbsp;
+            <a href="app.html">&#128640; Play the Space Shooter Game</a>
+        </p>
+    </div>
+
+</body>
+</html>
